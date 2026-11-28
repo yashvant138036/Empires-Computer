@@ -1,4 +1,4 @@
-age = 50
+age = 30
 
 txt = f"Hell{age}"
 
